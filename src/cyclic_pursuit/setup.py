@@ -25,6 +25,7 @@ setup(
     entry_points={
         'console_scripts': [
             'controller = cyclic_pursuit.controller:main',
+	    'gz_pose_bridge = cyclic_pursuit.gz_pose_bridge:main',
             'pose_vir = cyclic_pursuit.variable_pose_publisher:main',
             'landing_client = cyclic_pursuit.landing:main',
         ],
